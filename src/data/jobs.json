@@ -1,0 +1,194 @@
+{
+  "jobs":[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "TechNova",
+    "location": "Lagos, Nigeria",
+    "type": "Full-time",
+    "remote": true,
+    "salaryMin": 150000,
+    "salaryMax": 300000,
+    "postedAt": "2026-11-20T09:30:00Z",
+    "tags": ["React", "JavaScript", "CSS", "HTML"],
+    "description": "We are looking for a frontend developer to build responsive and user-friendly web applications.",
+    "requirements": [
+      "Proficiency in HTML, CSS, and JavaScript",
+      "Experience with React",
+      "Understanding of responsive web design",
+      "Knowledge of Git and GitHub"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "CloudBridge",
+    "location": "Abuja, Nigeria",
+    "type": "Full-time",
+    "remote": false,
+    "salaryMin": 250000,
+    "salaryMax": 450000,
+    "postedAt": "2026-11-19T12:00:00Z",
+    "tags": ["Node.js", "Express", "MongoDB", "API"],
+    "description": "Join our engineering team to develop scalable backend services and REST APIs.",
+    "requirements": [
+      "Experience with Node.js and Express",
+      "Knowledge of MongoDB or PostgreSQL",
+      "Understanding of REST API development",
+      "Problem-solving skills"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "company": "PixelCraft",
+    "location": "Lagos, Nigeria",
+    "type": "Contract",
+    "remote": true,
+    "salaryMin": 120000,
+    "salaryMax": 250000,
+    "postedAt": "2026-11-18T10:15:00Z",
+    "tags": ["Figma", "UI Design", "UX Research", "Prototyping"],
+    "description": "We need a creative UI/UX designer to create intuitive digital experiences for our products.",
+    "requirements": [
+      "Proficiency in Figma",
+      "Understanding of user-centered design",
+      "Experience creating wireframes and prototypes",
+      "Strong visual design skills"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Junior JavaScript Developer",
+    "company": "CodeSphere",
+    "location": "Remote",
+    "type": "Internship",
+    "remote": true,
+    "salaryMin": 80000,
+    "salaryMax": 150000,
+    "postedAt": "2026-11-17T08:00:00Z",
+    "tags": ["JavaScript", "DOM", "ES6", "Git"],
+    "description": "An opportunity for an aspiring developer to gain practical experience building web applications.",
+    "requirements": [
+      "Basic knowledge of JavaScript",
+      "Understanding of HTML and CSS",
+      "Familiarity with DOM manipulation",
+      "Willingness to learn and collaborate"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "company": "InnovateLabs",
+    "location": "Port Harcourt, Nigeria",
+    "type": "Full-time",
+    "remote": true,
+    "salaryMin": 300000,
+    "salaryMax": 600000,
+    "postedAt": "2026-11-16T14:20:00Z",
+    "tags": ["React", "Node.js", "PostgreSQL", "REST API"],
+    "description": "We are hiring a full stack developer to build and maintain modern web applications.",
+    "requirements": [
+      "Experience with React",
+      "Experience with Node.js",
+      "Knowledge of relational databases",
+      "Understanding of frontend and backend architecture"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Product Manager",
+    "company": "NextWave",
+    "location": "Lagos, Nigeria",
+    "type": "Full-time",
+    "remote": false,
+    "salaryMin": 350000,
+    "salaryMax": 550000,
+    "postedAt": "2026-11-15T11:45:00Z",
+    "tags": ["Product Strategy", "Agile", "Leadership", "Analytics"],
+    "description": "Lead product development initiatives and collaborate with engineering, design, and business teams.",
+    "requirements": [
+      "Understanding of product management",
+      "Experience with Agile methodologies",
+      "Strong communication skills",
+      "Ability to analyze product metrics"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Data Analyst",
+    "company": "DataPoint",
+    "location": "Ibadan, Nigeria",
+    "type": "Part-time",
+    "remote": true,
+    "salaryMin": 100000,
+    "salaryMax": 200000,
+    "postedAt": "2026-11-14T09:00:00Z",
+    "tags": ["Excel", "SQL", "Python", "Power BI"],
+    "description": "Analyze business data and generate insights that support strategic decision-making.",
+    "requirements": [
+      "Knowledge of SQL",
+      "Proficiency in Excel",
+      "Basic Python skills",
+      "Experience with data visualization"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "DevOps Engineer",
+    "company": "StackWorks",
+    "location": "Remote",
+    "type": "Full-time",
+    "remote": true,
+    "salaryMin": 400000,
+    "salaryMax": 700000,
+    "postedAt": "2026-11-13T13:30:00Z",
+    "tags": ["Docker", "AWS", "CI/CD", "Linux"],
+    "description": "Help automate deployment pipelines and maintain reliable cloud infrastructure.",
+    "requirements": [
+      "Experience with Docker",
+      "Knowledge of cloud platforms",
+      "Understanding of CI/CD pipelines",
+      "Linux administration skills"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Graphic Designer",
+    "company": "CreativeHouse",
+    "location": "Enugu, Nigeria",
+    "type": "Contract",
+    "remote": false,
+    "salaryMin": 90000,
+    "salaryMax": 180000,
+    "postedAt": "2026-11-12T15:00:00Z",
+    "tags": ["Photoshop", "Illustrator", "Branding", "Typography"],
+    "description": "Create compelling visual content for marketing campaigns and brand identities.",
+    "requirements": [
+      "Proficiency in Adobe Photoshop",
+      "Knowledge of Adobe Illustrator",
+      "Understanding of typography and layout",
+      "Creative portfolio"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Blockchain Developer",
+    "company": "BlockForge",
+    "location": "Remote",
+    "type": "Full-time",
+    "remote": true,
+    "salaryMin": 500000,
+    "salaryMax": 900000,
+    "postedAt": "2026-11-11T10:30:00Z",
+    "tags": ["Solidity", "Ethereum", "Web3.js", "Smart Contracts"],
+    "description": "Build and maintain blockchain applications and smart contracts for decentralized products.",
+    "requirements": [
+      "Knowledge of Solidity",
+      "Understanding of EVM-compatible blockchains",
+      "Experience with smart contract development",
+      "Knowledge of Web3 libraries"
+    ]
+  }
+]
+}
